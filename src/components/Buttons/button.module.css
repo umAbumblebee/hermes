@@ -1,0 +1,34 @@
+
+.type{
+    
+    --btn-padding:16px 24px;
+
+    --active-btn-bg:#610ceb;
+    --active-fontSize:16px;
+    --active-fontColor:#ffffff;
+    
+
+    --dormant-fontSize:14px;
+    --dormant-btn-bg:#ffffff;
+    --dormant-fontColor:#610ceb;
+    
+    display: flex;
+    flex-direction: row;
+    box-sizing: border-box;
+}
+
+.active{
+   background-color: var(--active-btn-bg);
+   color: var(--active-fontColor);
+   font-size: var(--active-fontSize);
+   padding: var(--btn-padding);
+   transition: 0.4s ease-in;
+}
+
+.dormant{
+     background-color: var(--dormant-btn-bg);
+   color: var(--dormant-fontColor);
+   font-size: var(--dormant-fontSize);
+   padding: var(--btn-padding);  
+   transition: 0.4s ease-in;
+}

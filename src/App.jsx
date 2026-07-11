@@ -1,6 +1,7 @@
 // Add the file extension explicitly to see if it forces Vite to resolve it:
 import CtaButton from "./components/Buttons/mainButton.jsx";
 import './App.css';
+import MidCard from "./components/product-cards/main-card/card1.jsx";
 
 export default function LandingPage(){
 
@@ -9,7 +10,6 @@ export default function LandingPage(){
        
        <div className="overlay"></div>
 
-     
          <nav>
 
             <div className="logo">
@@ -39,6 +39,8 @@ export default function LandingPage(){
 
             <CtaButton/>
        </div>
+
+      
     </section>
   )
 }
