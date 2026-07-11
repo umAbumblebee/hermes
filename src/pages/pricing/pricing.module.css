@@ -1,0 +1,65 @@
+/* ==========================
+   Page Layout & Typography
+   ========================== */
+.pageWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2rem;
+  padding: 40px 20px 20px 20px;
+  
+  /* FIXED: Stretch the wrapper completely across the screen bounds */
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  
+  box-sizing: border-box;
+  background-color:  rgba(247, 247, 247, 0.979);
+}
+
+/* Horizontal card row container */
+.cardsRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center; 
+  justify-content: center;
+  gap: 1.5rem;
+  width: 100%;
+  
+  /* Keeps the maximum width constrained here so cards don't drift too far apart */
+  max-width: 1200px; 
+  
+  flex-wrap: wrap; 
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  box-sizing: border-box; /* Prevents padding from breaking layout widths */
+}
+
+.headline {
+  width: 100%;
+  /* Restricts the text line lengths on ultra-wide viewports */
+  max-width: 1200px; 
+  text-align: center;
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.headline h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111111;
+  margin: 0;
+}
+
+.headline p {
+  font-size: 1.125rem;
+  color: #666666;
+  margin: 0 0 1rem 0;
+}
+
+

@@ -15,6 +15,9 @@
     display: flex;
     flex-direction: row;
     box-sizing: border-box;
+    border:1px #ffffff solid;
+    border-radius: 20px;
+    background-color: #ffffff;
 }
 
 .active{
@@ -23,6 +26,8 @@
    font-size: var(--active-fontSize);
    padding: var(--btn-padding);
    transition: 0.4s ease-in;
+   border:none;
+   border-radius: 20px;
 }
 
 .dormant{
@@ -30,5 +35,8 @@
    color: var(--dormant-fontColor);
    font-size: var(--dormant-fontSize);
    padding: var(--btn-padding);  
+   border:none;
+   border-radius: 20px;
    transition: 0.4s ease-in;
 }
+

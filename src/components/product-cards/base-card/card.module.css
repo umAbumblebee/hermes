@@ -1,0 +1,174 @@
+/* ==========================
+   Card Styling
+   ========================== */
+.card {
+  /* Colors */
+  --card-bg: rgba(255, 255, 255, 0.85); /* Slightly increased opacity for better text contrast */
+  --heading-color: #111111;
+  --text-color: #444445;
+  --accent-purple: #8646fd;
+  --border-color: rgba(0, 0, 0, 0.08);
+  
+  /* Typography Sizes */
+  --price-font: 3rem;
+  --heading-font: 1.5rem;
+  --text-font: 1rem;
+  --small-font: 0.875rem;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+
+  /* Radius */
+  --card-radius: 24px;
+  --button-radius: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+
+  width: 100%;
+  max-width: 340px;
+  min-height: 500px;
+  padding: var(--space-xl);
+  box-sizing: border-box;
+
+  background: var(--card-bg);
+  backdrop-filter: blur(8px); /* Gives that glassy, premium Behance look */
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+
+  color: var(--text-color);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(134, 70, 253, 0.12); /* Subtle colored glow on hover */
+}
+
+/* ==========================
+   Header Elements
+   ========================== */
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.price,
+.planName,
+.description {
+  margin: 0;
+}
+
+.price {
+  font-size: var(--price-font);
+  font-weight: 800;
+  color: var(--heading-color);
+  line-height: 1.1;
+  display: flex;
+  align-items: baseline;
+}
+
+.period {
+  margin-left: 4px;
+  color: var(--text-color);
+  font-size: var(--text-font);
+  font-weight: 400;
+}
+
+.planName {
+  font-size: var(--heading-font);
+  font-weight: 700;
+  color: var(--heading-color);
+  margin-top: var(--space-xs);
+}
+
+.description {
+  color: var(--text-color);
+  font-size: var(--small-font);
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+/* ==========================
+   Features List
+   ========================== */
+.features {
+  flex: 1; /* Pushes the footer down cleanly */
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.features li {
+  position: relative;
+  padding-left: 1.75rem;
+  color: var(--text-color);
+  font-size: var(--text-font);
+  font-weight: 500;
+}
+
+.features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: 800;
+  color: var(--accent-purple); /* Custom color checkmark stands out beautifully */
+}
+
+/* ==========================
+   Footer & Action Button
+   ========================== */
+.footer {
+  width: 100%;
+  margin-top: auto;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 0.9rem 1.25rem;
+
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: var(--button-radius);
+  background: #ffffff;
+  
+  color: var(--heading-color);
+  font-size: var(--text-font);
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  background: var(--accent-purple);
+  color: #ffffff;
+  border-color: var(--accent-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(134, 70, 253, 0.25);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--accent-purple);
+  outline-offset: 3px;
+}

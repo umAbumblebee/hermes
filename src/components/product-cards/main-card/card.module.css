@@ -2,7 +2,7 @@
   /* ==========================
      Colors
   ========================== */
-  --card-bg: rgba(134, 70, 253, 0.58);
+  --card-bg: #5f75e6;
   --main-color: #ffffff;
   --text-color: #f1f1f1;
   --border-color: rgba(255, 255, 255, 0.2);
@@ -190,7 +190,8 @@
 
   background: transparent;
 
-  color: var(--main-color);
+  color: #5f75e6;
+  background-color:#ffffff;
 
   font-size: var(--text-font);
   font-weight: 600;

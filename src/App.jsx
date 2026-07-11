@@ -1,10 +1,13 @@
 // Add the file extension explicitly to see if it forces Vite to resolve it:
 import CtaButton from "./components/Buttons/mainButton.jsx";
 import './App.css';
-import MidCard from "./components/product-cards/main-card/card1.jsx";
+import { useNavigate } from 'react-router-dom';
+
 
 export default function LandingPage(){
-
+  
+  const navigate=useNavigate();
+  
   return(
     <section className="hero">
        
@@ -23,7 +26,7 @@ export default function LandingPage(){
             <a href="/">About</a>
             </div> 
             
-            <button className="secondary">Pricing</button>
+            <button className="secondary" onClick={() => navigate('/pricing')}>Pricing</button>
          </nav>
 
 
